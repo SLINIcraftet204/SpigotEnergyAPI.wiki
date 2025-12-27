@@ -6,6 +6,6 @@ Here you will find everything for integrating this API in your CrayonSMP Plugin 
 
 You can choose from:
 
- - German Documentation
+ - [German Documentation](https://github.com/SLINIcraftet204/SpigotEnergyAPI/wiki/Entwicklerdokumentation-(DE))
 
- - English Documentation
+ - [English Documentation](https://github.com/SLINIcraftet204/SpigotEnergyAPI/wiki/Developer-Documentation-(EN))
